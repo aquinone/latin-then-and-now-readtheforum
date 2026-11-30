@@ -17,36 +17,18 @@ document.querySelectorAll(".compare__frame").forEach((frame) => {
   update();
 });
 
-
-  // Which stop is the reader at?
-  let i = 0;
-  while (i < stops.length - 1 && line >= tops[i + 1]) i++;
-
-
 // ===== Reading progress bar =====
 const bar = document.querySelector(".progress span");
 function setProgress() {
   const max = document.documentElement.scrollHeight - window.innerHeight;
   bar.style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
 }
-
-let ticking = false;
-function onScroll() {
-  if (ticking) return;
-  ticking = true;
-  requestAnimationFrame(() => {
-    setProgress();
-    updateTour();
-    ticking = false;
-  });
-}
-window.addEventListener("scroll", onScroll, { passive: true });
-window.addEventListener("resize", onScroll);
-window.addEventListener("load", onScroll);
-onScroll();
+window.addEventListener("scroll", setProgress, { passive: true });
+window.addEventListener("resize", setProgress);
+setProgress();
 
 // ===== Fade sections in as you scroll =====
-const items = document.querySelectorAll(".text, .compare, .stats, .route");
+const items = document.querySelectorAll(".text, .compare, .stats");
 if ("IntersectionObserver" in window) {
   const io = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
