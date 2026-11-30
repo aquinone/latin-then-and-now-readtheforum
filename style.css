@@ -1,7 +1,7 @@
 /* ===== Colors & fonts (edit these to restyle the whole page) ===== */
 :root {
-  --paper: #faf7f2;
-  --ink: #faf9f6;
+  --paper: #ffffff;            /* page background */
+  --ink: #1c1a17;              /* text color */
   --muted: #6b645a;
   --rule: #ddd5c8;
   --accent: #a3341f;          /* headline / kicker color */
@@ -200,7 +200,6 @@ body {
   z-index: 4;
   touch-action: pan-y;
 }
-.compare__range:focus-visible + * ,
 .compare__frame:has(.compare__range:focus-visible) {
   outline: 3px solid var(--accent);
   outline-offset: 3px;
@@ -266,7 +265,6 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   .reveal { opacity: 1; transform: none; transition: none; }
-  .map-pin__pulse { animation: none; }
   html { scroll-behavior: auto; }
 }
 
@@ -278,9 +276,4 @@ body {
   .compare figcaption { padding: .6rem 1rem 0; }
   .compare--wide .compare__frame { aspect-ratio: 3 / 2; }
   .stats__num { font-size: 2.1rem; }
-  .route { margin-left: -1rem; margin-right: -1rem; padding-left: 1rem; padding-right: 1rem; }
-  .minimap {
-    left: 10px; right: 10px; bottom: 10px; width: auto;
-    display: flex; align-items: center; gap: .75rem; padding: .5rem;
-  }
 }
