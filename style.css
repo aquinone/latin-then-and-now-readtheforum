@@ -7,7 +7,7 @@
   --accent: #a3341f;          /* headline / kicker color */
   --past: #8a6d3b;            /* sepia tag for old photos */
   --present: #1f5f8b;         /* blue tag for new photos */
-  --serif-display: "Playfair Display", Georgia, serif;
+  --serif-display: "Special Elite", "Courier New", monospace;
   --serif-body: "Source Serif 4", Georgia, serif;
   --sans: "Inter", system-ui, sans-serif;
   --measure: 680px;           /* width of text column */
