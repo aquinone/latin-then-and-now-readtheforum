@@ -11,29 +11,8 @@
   --serif-body: "Source Serif 4", Georgia, serif;
   --sans: "Inter", system-ui, sans-serif;
   --measure: 680px;           /* width of text column */
-  /* campus map colors */
-  --map-ground: #ece5d8;
-  --map-building: #cfc4b1;
-  --map-field: #b9d1a6;
-  --map-road: #d9d1c3;
-  --map-tree: #9dbb8a;
-  --route: var(--accent);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #161513;
-    --ink: #ece7de;
-    --muted: #a39b8f;
-    --rule: #39352f;
-    --accent: #e0765f;
-    --map-ground: #23211e;
-    --map-building: #3d3933;
-    --map-field: #2f4428;
-    --map-road: #2d2a26;
-    --map-tree: #3e5634;
-  }
-}
 
 * { box-sizing: border-box; }
 
